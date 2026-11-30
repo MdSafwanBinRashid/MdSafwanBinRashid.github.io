@@ -1,0 +1,22 @@
+:root{--bg:#edf0f3;--ink:#1d2733;--muted:#5b6775;--accent:#285096;--line:#d3d9e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Charter,"Iowan Old Style",Georgia,serif}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:44rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--line);font:600 .95rem system-ui,sans-serif}
+nav a{text-decoration:none;color:var(--muted)}
+nav a[aria-current],nav a:hover{color:var(--accent)}
+h1{font-size:2.6rem;line-height:1.15;margin:2.5rem 0 .25rem}
+h2{font-size:1.35rem;margin:2.5rem 0 .75rem;color:var(--accent)}
+h3{font-size:1.05rem;margin:0}
+.sub,.date,.meta{color:var(--muted);font-size:.95rem}
+.hero{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.hero img{width:9rem;height:9rem;border-radius:50%;object-fit:cover}
+ul.plain{list-style:none;padding:0;margin:0}
+.item{padding:.9rem 0;border-top:1px solid var(--line)}
+.item p{margin:.2rem 0 0}
+.date{font-family:system-ui,sans-serif;margin:0 0 .1rem}
+.links a{margin-right:1rem}
+footer{margin-top:3rem;font-size:.9rem;color:var(--muted)}
+@media(max-width:480px){h1{font-size:2.1rem}body{font-size:17px}}
